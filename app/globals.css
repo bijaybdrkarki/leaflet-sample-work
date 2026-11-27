@@ -5,12 +5,6 @@
   --foreground: #171717;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
 
 @media (prefers-color-scheme: dark) {
   :root {
@@ -23,4 +17,76 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin : 0.67em 0;
+}
+
+
+h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin : 0.83em 0;
+}
+
+
+h3 {
+  font-size: 1.17rem;
+  font-weight: 700;
+  margin : 1em 0;
+}
+
+table{
+  border-collapse : collapse;
+  margin: 1rem 0;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 0.6rem;
+  text-align: left;
+}
+
+th {
+  background: #f3f4f6;
+}
+
+input, select {
+  padding: 0.4rem;
+  border: 1px solid #aaa;
+  border-radius : 4px
+}
+
+button {
+  padding: 0.6rem 1rem;
+  border: 0;
+  border-radius: 4px;
+  background: #4b286d;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover:not(:disabled){
+  background: #341a4d;
+}
+
+button:disabled{
+  background: #aaa;
+  cursor: not-allowed;
+}
+
+nav button[aria-pressed="true"]{
+  background: #341a4d;
+  outline : 2px solid #341a4d;
+  outline-offset: 2px;
+}
+
+.tier-label {
+  color: #111;
+  font-weight: bold;
+  white-space: nowrap;
+  pointer-events : none;
 }
